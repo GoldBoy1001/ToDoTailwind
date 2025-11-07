@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<link rel="icon" type="image/svg+xml" href="/vite.svg" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>to-do</title>
+</head>
+
+<body>
+	<div id="app">
+		<header class="  bg-blue-500 p-4 ">
+			<div class="flex justify-center align-center ">
+				<input id="search"
+					class="bg-white cursor-pointer bg-amber-50 p-2 rounded-sm w-2xl outline-none focus:shadow-[-10px_1px_13px_0px_rgba(0,0,0,0.2),10px_-1px_23px_0px_rgba(0,0,0,0.2),0px_0px_10px_0px_rgba(0,0,0,0)]"
+					type="search" placeholder="task name" required>
+				<button
+					class="rounded-sm transition w-10 h-10 flex justify-center items-center cursor-pointer shadow-[0_2px_4px_rgba(0,0,0,0.2),_0_8px_16px_rgba(0,0,0,0.2)] ml-4 hover:scale-110 active:scale-100">
+					<svg width="20px" height="20px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path fill-rule="evenodd" clip-rule="evenodd"
+							d="M11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19C12.8487 19 14.551 18.3729 15.9056 17.3199L19.2929 20.7071C19.6834 21.0976 20.3166 21.0976 20.7071 20.7071C21.0976 20.3166 21.0976 19.6834 20.7071 19.2929L17.3199 15.9056C18.3729 14.551 19 12.8487 19 11C19 6.58172 15.4183 3 11 3ZM5 11C5 7.68629 7.68629 5 11 5C14.3137 5 17 7.68629 17 11C17 14.3137 14.3137 17 11 17C7.68629 17 5 14.3137 5 11Z"
+							fill="#fff" />
+					</svg>
+				</button>
+			</div>
+		</header>
+		<main class="p-10">
+			<div class="shadow-md p-5 rounded-sm">Добавить задачу</div>
+			<div class="">задачи</div>
+		</main>
+	</div>
+	<script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
